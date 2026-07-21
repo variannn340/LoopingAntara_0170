@@ -18,7 +18,7 @@ int main() {
         x = rand() % 10; //Pengubah nilai x
     } while (x <= 5); // Syarat
 
-    cout << "Bilangan acak d0-while yang terakhir = " << x << endl;
+    cout << "Bilangan acak do-while yang terakhir = " << x << endl;
     cout << endl;
 
     return 0;
